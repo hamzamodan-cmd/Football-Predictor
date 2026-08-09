@@ -1,0 +1,77 @@
+/* ===================================================================
+   TOUCHLINE — Design Tokens
+   A dark, pitch-and-broadcast-graphics aesthetic: deep turf backgrounds,
+   chalk-line dividers, and a mono "scoreboard" data face for numbers.
+   =================================================================== */
+
+:root {
+  /* ---- Color: named per the design plan ---- */
+  --pitch-night: #0b1f17;      /* primary background, deep turf-under-lights */
+  --pitch-night-2: #0f2a1f;    /* secondary panel background */
+  --pitch-night-3: #142f23;    /* raised card background */
+  --line-slate: #24402f;       /* hairline borders, pitch-line dividers */
+  --line-slate-soft: #1a3226;  /* subtler border on dark panels */
+  --touchline-white: #f3f7f2;  /* primary text on dark */
+  --mist: #90a89b;             /* muted / secondary text */
+  --mist-dim: #62796d;         /* tertiary / caption text */
+  --turf: #1f7a4d;             /* brand green — primary accent */
+  --turf-bright: #2fae6e;      /* hover / active state of turf */
+  --chalk-lime: #c9f031;       /* electric highlight — data, CTAs, focus */
+  --chalk-lime-dim: #a8cc2a;
+  --amber-card: #ffb020;       /* secondary accent — stat call-outs */
+  --pitch-red: #e5484d;        /* sparing use — negative stat / live dot */
+
+  /* ---- Typography ---- */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  --fs-2xs: 0.6875rem;   /* 11px */
+  --fs-xs: 0.75rem;      /* 12px */
+  --fs-sm: 0.875rem;     /* 14px */
+  --fs-base: 1rem;       /* 16px */
+  --fs-md: 1.125rem;     /* 18px */
+  --fs-lg: 1.375rem;     /* 22px */
+  --fs-xl: 1.75rem;      /* 28px */
+  --fs-2xl: 2.5rem;      /* 40px */
+  --fs-3xl: 3.5rem;      /* 56px */
+  --fs-4xl: 4.75rem;     /* 76px */
+
+  /* ---- Spacing scale ---- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+  --sp-10: 8rem;
+
+  /* ---- Layout ---- */
+  --content-max: 1240px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-med: 320ms;
+  --dur-slow: 900ms;
+
+  /* ---- Elevation ---- */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+  --shadow-lift: 0 20px 48px -16px rgba(0, 0, 0, 0.65);
+  --glow-lime: 0 0 0 1px rgba(201, 240, 49, 0.35), 0 0 24px -4px rgba(201, 240, 49, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+    --dur-slow: 0ms;
+  }
+}

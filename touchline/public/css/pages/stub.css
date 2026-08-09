@@ -1,0 +1,74 @@
+/* ===================================================================
+   TOUCHLINE — Section shells (Players, Compare, Teams, Leagues, Matches)
+   These pages carry the same system as the homepage while their full
+   feature sets are built out next.
+   =================================================================== */
+
+.page-hero {
+  padding: var(--sp-8) 0 var(--sp-6);
+  border-bottom: 1px solid var(--line-slate-soft);
+}
+
+.page-hero__kicker {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--turf-bright);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: var(--sp-3);
+}
+
+.page-hero h1 {
+  font-size: var(--fs-3xl);
+  max-width: 640px;
+}
+
+.page-hero p {
+  max-width: 560px;
+  margin-top: var(--sp-4);
+  font-size: var(--fs-md);
+}
+
+.build-panel {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  flex-wrap: wrap;
+}
+
+.build-panel__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background: rgba(201, 240, 49, 0.1);
+  border: 1px solid rgba(201, 240, 49, 0.3);
+  color: var(--chalk-lime);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.roadmap-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  padding: var(--sp-4) 0;
+  border-bottom: 1px solid var(--line-slate-soft);
+  font-size: var(--fs-sm);
+  color: var(--mist);
+}
+
+.roadmap-list li:last-child {
+  border-bottom: none;
+}
+
+.roadmap-list .badge {
+  flex-shrink: 0;
+}

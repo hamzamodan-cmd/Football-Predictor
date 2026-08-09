@@ -1,0 +1,167 @@
+/* ===================================================================
+   TOUCHLINE — Home / Dashboard page
+   =================================================================== */
+
+.hero {
+  position: relative;
+  padding: var(--sp-9) 0 var(--sp-7);
+  text-align: center;
+  isolation: isolate;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--turf-bright);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: var(--sp-5);
+}
+
+.hero h1 {
+  font-size: var(--fs-4xl);
+  max-width: 900px;
+  margin: 0 auto;
+  color: var(--touchline-white);
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: var(--chalk-lime);
+}
+
+.hero__sub {
+  max-width: 560px;
+  margin: var(--sp-5) auto var(--sp-7);
+  font-size: var(--fs-md);
+  color: var(--mist);
+}
+
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: var(--fs-3xl);
+  }
+}
+
+/* ---------- Ticker content ---------- */
+
+.ticker__wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Overview stat strip ---------- */
+
+.overview-strip {
+  margin-top: var(--sp-8);
+}
+
+/* ---------- Feature grid section ---------- */
+
+.feature-card__index {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  color: var(--mist-dim);
+}
+
+/* ---------- Split panel: leaderboard + chart ---------- */
+
+.split-panels {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: var(--sp-5);
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .split-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+.league-select {
+  background: var(--pitch-night-2);
+  border: 1px solid var(--line-slate);
+  color: var(--touchline-white);
+  font-size: var(--fs-xs);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+}
+
+/* ---------- Analytics teaser (heatmap + write-up) ---------- */
+
+.teaser-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: var(--sp-7);
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .teaser-grid {
+    grid-template-columns: 1fr;
+    gap: var(--sp-5);
+  }
+}
+
+.teaser-copy h2 {
+  font-size: var(--fs-2xl);
+  margin-bottom: var(--sp-4);
+}
+
+.teaser-copy p {
+  font-size: var(--fs-base);
+  margin-bottom: var(--sp-5);
+}
+
+.teaser-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-6);
+}
+
+.teaser-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  font-size: var(--fs-sm);
+  color: var(--mist);
+}
+
+.teaser-list svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--turf-bright);
+}
+
+/* ---------- API status footer note ---------- */
+
+.status-strip {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--fs-xs);
+  color: var(--mist-dim);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mist-dim);
+  flex-shrink: 0;
+}
+
+.status-dot.is-live {
+  background: var(--turf-bright);
+  box-shadow: 0 0 0 3px rgba(47, 174, 110, 0.2);
+}
+
+.status-dot.is-demo {
+  background: var(--amber-card);
+  box-shadow: 0 0 0 3px rgba(255, 176, 32, 0.2);
+}
